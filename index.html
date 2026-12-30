@@ -1,0 +1,13 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>الشاطر حسن | الأستاذ حسن الديب</title>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><button id="th" onclick="theme()">داكن / فاتح</button><img src="logo.jpg" alt="لوجو الشاطر حسن"><h1>مع الشاطر حسن إن شاء الله نقفّل</h1><div>الأستاذ حسن الديب · أستاذ اللغة العربية · الثالث الإعدادي</div><div>شطارتك من شطارة أستاذك</div></header>
+<nav><a href="#files">المذكرات</a><a href="#quick">اختبار سريع</a><a href="#exam">امتحان شامل</a><a href="#ask">اسأل المستر</a><a href="#contact">تواصل</a></nav>
+<section id="files"><h2>المذكرات</h2><div id="list"></div></section>
+<section id="quick"><h2>امتحانات سريعة</h2><div id="menu" class="cards"></div><div id="play" hidden><button onclick="back()">رجوع للامتحانات</button><h3 id="pt"></h3><div id="q1"></div><button id="nx" onclick="step()">السؤال التالي</button></div></section>
+<section id="exam"><h2>الامتحان الشامل</h2><p>جاوب على كل الأسئلة وبعدين صحّح.</p><button id="go" onclick="openExam(true)">ابدأ الامتحان الشامل (١٠ أسئلة)</button><div id="ex" hidden><button onclick="openExam(false)">خروج من الامتحان</button><div id="q2"></div><button onclick="grade()">صحّح الامتحان</button><button onclick="make()">إعادة الامتحان</button><h3 id="score" aria-live="polite"></h3></div></section>
+<section id="ask"><h2>اسأل المستر</h2><p>سؤالك أو طلبك بيوصل للمستر لوحده، ومن غير ما تكتب اسمك.</p><textarea id="msg" rows="4" placeholder="اكتب سؤالك هنا"></textarea><button onclick="send()">إرسال كمجهول</button><button onclick="wa()">إرسال واتساب (رقمك هيظهر)</button><p id="st" aria-live="polite"></p></section>
+<section id="contact"><h2>تواصل مع المستر</h2>
+<a class="btn" href="https://wa.me/201009474229">واتساب ‎+20 10 09474229</a><a class="btn" href="tel:+201009474229">اتصال</a><a class="btn" href="https://www.facebook.com/share/g/1FWsMzdA9a/">المجموعة</a><a class="btn" href="https://www.facebook.com/share/1dRPoRtMgF/">الحساب الشخصي</a><a class="btn" href="https://www.facebook.com/share/1Eh9v5mf3s/">حساب العمل</a></section>
+<footer>الشاطر حسن · الأستاذ حسن الديب</footer>
+<script src="script.js"></script></body></html>
