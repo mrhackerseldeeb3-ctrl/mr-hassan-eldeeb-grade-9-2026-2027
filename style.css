@@ -1,0 +1,18 @@
+:root{--n:#0b3a63;--d:#072947;--g:#d9ab4a;--p:#f7f9fc}*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Cairo,Tahoma,sans-serif;background:var(--p);color:#14263a;line-height:1.9}
+header{background:radial-gradient(circle at 50% 30%,#11528a,var(--d));color:#fff;text-align:center;padding:28px 16px;border-bottom:6px double var(--g)}
+header img{width:180px;border-radius:50%;border:3px solid var(--g)}h1,h2{font-family:'Aref Ruqaa',serif;margin:8px 0}h1{color:var(--g);font-size:2rem}
+nav{position:sticky;top:0;background:var(--d);display:flex;gap:6px;overflow-x:auto;padding:8px;z-index:2}nav a{color:#fff;text-decoration:none;white-space:nowrap;padding:2px 12px;border:1px solid var(--g);border-radius:20px}
+section{max-width:760px;margin:auto;padding:28px 16px;scroll-margin-top:55px}h2{color:var(--n);border-bottom:3px solid var(--g)}
+details,.q{background:#fff;border:1px solid #d5dfea;border-right:5px solid var(--g);border-radius:8px;padding:10px 14px;margin:10px 0}summary{font-weight:700;color:var(--n);cursor:pointer}
+button,.btn{font:inherit;background:var(--n);color:#fff;border:1px solid var(--g);border-radius:8px;padding:6px 16px;margin:4px;cursor:pointer;text-decoration:none;display:inline-block}
+.q button{display:block;width:100%;text-align:right;background:#fff;color:var(--n)}.q button.ok{background:#176b3a;color:#fff}.q button.no{background:#a52a2a;color:#fff}
+textarea,input{width:100%;font:inherit;padding:10px;border:1px solid #9fb2c8;border-radius:8px;margin:4px 0}footer{background:var(--d);color:#fff;text-align:center;padding:24px}
+
+:root[data-t=dark]{--p:#0a1420}
+[data-t=dark] body{color:#e8eef6}[data-t=dark] :is(details,.q,.card,textarea,.q button){background:#132438;color:#e8eef6;border-color:#31506f;border-right-color:var(--g)}
+[data-t=dark] :is(h2,summary){color:var(--g)}[data-t=dark] .q button.ok{background:#176b3a}[data-t=dark] .q button.no{background:#a52a2a}
+#th{position:absolute;top:10px;left:10px}header{position:relative;padding-top:60px}header img{max-width:45vw}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.card{background:#fff;color:var(--n);border:2px solid var(--g);border-radius:40px 40px 8px 8px;padding:20px 8px;font-weight:700;font-size:1.1rem;margin:0}
+h1{font-size:clamp(1.4rem,5vw,2.4rem)}section{max-width:900px}[hidden]{display:none!important}
